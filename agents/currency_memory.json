@@ -1,0 +1,1 @@
+{"last_amount": "5", "last_from": "USD", "last_to": "YEN", "history": [{"query": "convert 1 CAD to USD", "amount": "1", "from": "CAD", "to": "USD", "result": 1.385657017103622}, {"query": "convert 100", "amount": "100", "from": "CAD", "to": "USD", "result": 72.298738}, {"query": "convert 5 usd to yen", "amount": "5", "from": "USD", "to": "YEN", "result": 0.0339420092162132}]}
